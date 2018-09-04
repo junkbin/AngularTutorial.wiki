@@ -3,6 +3,8 @@
 * CSS Flexbox
 * CSS GRID
 * CSS Media Query.
+* Parallelx
+
 
 ### Angular framework `Topics`
 * Angular Bootstrap Integration.
@@ -15,6 +17,10 @@
 * Promise 
 * Async, Await
 
+### CLONE
+* Google Search
+* Facebook Home
+* Weather Application
     
 ````
 CODE BLOCK
