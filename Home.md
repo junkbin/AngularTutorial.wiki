@@ -17,7 +17,7 @@
 * Promise 
 * Async, Await
 
-### Clone
+### Clone Application
 * Google Search
 * Facebook Home
 * Weather Application
