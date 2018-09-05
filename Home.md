@@ -7,10 +7,15 @@
 
 
 ### Angular framework `Topics`
+* AngularJS vs Angular
 * Angular Bootstrap Integration.
 * Angular [Flexlayout](https://github.com/angular/flex-layout/wiki) Integration. 
 * Angular Material Integration.
 * Angular Form Module.
+* Services
+* Routing
+* Pipe
+* Guard
 
 ### Advance JS Topics
 * Rx JS & Observable.
@@ -25,6 +30,12 @@
 * Google Search
 * Facebook Home
 * Weather Application
+
+### Adv Angular
+* Routing - Relative reference. (nginx setup)
+* Integration with Redux
+* Animation
+
     
 ````
 CODE BLOCK
