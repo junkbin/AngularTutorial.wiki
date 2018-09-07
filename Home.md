@@ -4,6 +4,10 @@
 * CSS GRID
 * CSS Media Query.
 * Parallelx
+* Object Fit.
+* Position 
+* Variables
+* Web Fonts
 
 
 ### Angular framework `Topics`
