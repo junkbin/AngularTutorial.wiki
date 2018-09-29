@@ -8,6 +8,7 @@
 * Position 
 * Variables
 * Web Fonts
+* CSS message curve chat like feature. 
 
 
 ### Angular framework `Topics`
